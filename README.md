@@ -59,6 +59,8 @@ See [changelog](CHANGELOG.md) for the findings and repairs in 0.1.1.
 
 ## Project ecosystem
 
+[**Project portfolio and development status**](docs/PORTFOLIO.md) describes Brainstorm, FileDeck, MDeck, VDeck, GDeck and XDeck, with current verification and licensing boundaries.
+
 - **Brainstorm Core Toolkit** (this repository): MIT-licensed calculator, calendar and circadian engines.
 - [Brainstorm Android Community](https://github.com/kiragodmode/Brainstorm-Android-Community): MIT-licensed offline Android source preview with selected 6.74 UI components and four-viewport regression tests; not the full private APK.
 - [FileDeck](https://github.com/kiragodmode/FileDeck): separate public Android file-manager development snapshots. Its license and current native build status are documented there.

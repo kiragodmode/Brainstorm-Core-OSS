@@ -1,0 +1,43 @@
+# Brainstorm project portfolio
+
+**Maintainer: [kiragodmode](https://github.com/kiragodmode)**  
+**Last updated: 24 December 2026**
+
+Brainstorm is a local-first, modular Android productivity workspace. Separating file management, audio, video, gallery and embedded browsing lets each component evolve independently, while the Core remains focused on productivity. The projects are in active development. The public repositories below are independent, reviewed snapshots; they are not a claim that every application or its entire production codebase is open source.
+
+## Public projects
+
+| Project | Purpose | Current public status |
+| --- | --- | --- |
+| [Brainstorm Core Toolkit](https://github.com/kiragodmode/Brainstorm-Core-OSS) | Dependency-free reusable calculator, recurrence calendar and circadian color engines; offline interactive demo. | 0.1.1, MIT. 22 test groups across three time zones; runnable examples. |
+| [Brainstorm Android Community](https://github.com/kiragodmode/Brainstorm-Android-Community) | Restricted offline WebView preview of Home, Notes, Calendar and Alarm screens, plus selected production 6.74 UI components. | 0.1.0, MIT. Four-viewport browser tests passed; native community build/device testing pending. |
+| [FileDeck](https://github.com/kiragodmode/FileDeck) | Android file manager: browsing, storage search, selection and file operations, Open with, preferred media apps, and local HTML preview. | 0.2.4 unsigned native build; full matching source and test evidence public. No redistribution license selected yet. |
+
+## Related standalone Android applications
+
+These development applications have been separated from Brainstorm's media and browser modules. Their descriptions and verification status are included here for context; full source and downloadable binaries are not published in this repository.
+
+| App | Purpose and implemented capabilities | Development status |
+| --- | --- | --- |
+| **MDeck** | Local music library, artist/album/folder filtering, playlists, queue, mini-player, playback notifications and system media controls. | 0.1.2-test: separate signed Android test package, after seven staged source audits. Six browser regression suites, five Java policy suites, SDK compilation, packaged asset integrity and v2/v3 signature verification passed. Original 0.1.1 unchanged; actual handset playback and lock-screen verification pending. |
+| **VDeck** | Local video library, folders, thumbnails, search, favourites, playback history, video playback and Android Open with eligibility. | 0.1.4 signed development build; combined layout, playback and device regression audit planned next. |
+| **GDeck** | Local gallery, pinned folders and favourites, multi-selection, sharing, moving/deleting images, viewer gestures, cropping and photo details. | 0.1.1 signed development build; real-device default image viewer behavior and regression audit pending. |
+| **XDeck** | Compact tabbed web workspace with split-view and floating controls. | 1.0.8 signed development build; browser/site behavior and real-device checks pending. |
+
+## Engineering approach
+
+- Offline-first components where practical; optional integrations require explicit authorization. Local media is handled by platform services rather than a bundled online streaming service.
+- Separate app identities and signing certificates for isolated test installations; a test APK is not an in-place production update.
+- Validate exact source checkpoints, replay reversible patches, test narrow and landscape layouts, run synthetic regression cases, compile locally and verify packaged assets/signatures. Avoid claiming real-device results from browser simulations.
+- Preserve accessibility: readable controls, visible keyboard focus, reduced-motion support, sensible status announcements, and generous touch targets.
+- Release code only after review of license, credentials, personal information and signing material. Private account data and deployment credentials never belong in a public source repository.
+
+## Next work
+
+- Continue Android handset testing and detailed regression for VDeck and GDeck.
+- Improve FileDeck live search display, safe handling of HTML previews and explicit Open with fallback. Google Drive transfers remain planned, not implemented.
+- Extend public documentation and reproducible tests for reviewed components before expanding public source scope.
+
+## Contribution and licensing
+
+For contributions, see each public repository's own README, license and contribution guidelines. MIT applies only to reviewed MIT-licensed code in the two Brainstorm public repositories; FileDeck and private application sources are not implicitly MIT-licensed. The project is newly public, and no download totals, active user counts, production adoption or external program approval are claimed.
