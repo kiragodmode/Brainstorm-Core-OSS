@@ -1,11 +1,11 @@
 {
   "name": "brainstorm-core-toolkit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "description": "Dependency-free Brainstorm productivity engines and offline demo",
   "license": "MIT",
   "scripts": {
-    "test": "node --test tests/core.test.cjs"
+    "test": "node --test tests/*.test.cjs"
   },
   "engines": {
     "node": ">=18"
