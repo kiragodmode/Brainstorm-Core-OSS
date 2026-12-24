@@ -35,7 +35,8 @@ These development applications have been separated from Brainstorm's media and b
 ## Next work
 
 - Test the separate VDeck, MDeck, GDeck and XDeck candidate packages on a physical handset; verify native playback, startup, gallery permissions, default app behavior, browser capture, split gestures and accessibility.
-- Improve FileDeck live search display, safe handling of HTML previews and explicit Open with fallback. Google Drive transfers remain planned, not implemented.
+- **FileDeck 0.3.0 candidate (not a public release):** optional personal Google Drive authorization, folder browsing/search, batch resumable transfers, encrypted recovery queue, destination picker and preferred media routing are staged. 169,889 synthetic policy and dummy-file checks, eight local UI regression profiles and real Google Play services/Android Gradle compile-only validation passed. The public 0.2.4 release remains unchanged; OAuth project setup, signed test package, handset testing and actual Drive operations are pending. Google Docs export and guaranteed background service transfers are not implemented.
+- Improve FileDeck live search display and safe handling of HTML previews; verify real-device file operations and explicit Open with fallback.
 - Extend public documentation and reproducible tests for reviewed components before expanding public source scope.
 
 ## Contribution and licensing
