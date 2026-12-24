@@ -20,7 +20,7 @@ These development applications have been separated from Brainstorm's media and b
 | App | Purpose and implemented capabilities | Development status |
 | --- | --- | --- |
 | **MDeck** | Local music library, artist/album/folder filtering, playlists, queue, mini-player, playback notifications and system media controls. | 0.1.2-test: separate signed Android test package, after seven staged source audits. Six browser regression suites, five Java policy suites, SDK compilation, packaged asset integrity and v2/v3 signature verification passed. Original 0.1.1 unchanged; actual handset playback and lock-screen verification pending. |
-| **VDeck** | Local video library, folders, thumbnails, search, favourites, playback history, gesture controls, local sidecar subtitles, picture-in-picture, background video audio and Android Open with eligibility. | 0.1.4 signed development baseline unchanged; seven source audit stages replayed and final regression passed (8 Java policy suites, 7 browser suites, 5 viewport/accessibility profiles, 6 source contracts, Android SDK typecheck). Candidate remains source-only; no new APK or handset validation yet. |
+| **VDeck** | Local video library, folders, thumbnails, search, favourites, playback history, gesture controls, local sidecar subtitles, picture-in-picture, background video audio and Android Open with eligibility. | 0.1.4 signed development baseline unchanged; seven source audit stages replayed and final regression passed (8 Java policy suites, 7 browser suites, 5 viewport/accessibility profiles, 6 source contracts, Android SDK typecheck). Separate signed 0.1.5-test APK now built, with v2/v3 signatures and packaged asset integrity verified. Original package unchanged; handset validation pending. |
 | **GDeck** | Local gallery, pinned folders and favourites, multi-selection, sharing, moving/deleting images, viewer gestures, cropping and photo details. | 0.1.1 signed development build; source and packaged assets matched; detailed gallery regression and real-device default image viewer behavior are next. |
 | **XDeck** | Compact tabbed web workspace with split-view and floating controls. | 1.0.8 signed development build; browser/site behavior and real-device checks pending. |
 
@@ -34,7 +34,7 @@ These development applications have been separated from Brainstorm's media and b
 
 ## Next work
 
-- Begin the GDeck staged usability and reliability audit; reserve VDeck handset checks for a separately authorized test build.
+- Begin the GDeck staged usability and reliability audit; test the isolated VDeck package on a physical handset.
 - Improve FileDeck live search display, safe handling of HTML previews and explicit Open with fallback. Google Drive transfers remain planned, not implemented.
 - Extend public documentation and reproducible tests for reviewed components before expanding public source scope.
 
