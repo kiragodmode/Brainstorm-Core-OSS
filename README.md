@@ -60,6 +60,7 @@ See [changelog](CHANGELOG.md) for the findings and repairs in 0.1.1.
 ## Project ecosystem
 
 - **Brainstorm Core Toolkit** (this repository): MIT-licensed calculator, calendar and circadian engines.
+- [Brainstorm Android Community](https://github.com/kiragodmode/Brainstorm-Android-Community): MIT-licensed offline Android source preview with selected 6.74 UI components and four-viewport regression tests; not the full private APK.
 - [FileDeck](https://github.com/kiragodmode/FileDeck): separate public Android file-manager development snapshots. Its license and current native build status are documented there.
 
 The full Brainstorm Android and desktop applications, private sync service, personal records, keys and native signing material are outside the scope of this toolkit. No production-scale usage or adoption is claimed. The project is newly public and under active development.
