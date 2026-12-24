@@ -1,0 +1,9 @@
+'use strict';
+const {test}=require('node:test');const a=require('node:assert/strict');
+const calc=require('../lib/calculator'),cal=require('../lib/calendar'),theme=require('../lib/circadian');
+test('exact decimal addition and multiplication',()=>{a.equal(calc.evaluate('0.1+0.2').value,'0.3');a.equal(calc.evaluate('12.5*8').value,'100')});
+test('precision and safety',()=>{a.equal(calc.evaluate('1/0').ok,false);a.equal(calc.evaluate('alert(1)').ok,false);a.equal(calc.evaluate('1'.repeat(481)).ok,false)});
+test('day recurrence and monthly clamp',()=>{const t={date:'2026-01-01',repeat:'days',days:[1,3,5],skip:['2026-01-05']};a.equal(cal.isDue(t,new Date('2026-01-05T12:00:00')),false);a.equal(cal.isDue(t,new Date('2026-01-07T12:00:00')),true);a.equal(cal.isDue({date:'2026-01-31',repeat:'monthly'},new Date('2026-02-28T12:00:00')),true)});
+test('editing future recurring weekdays preserves historical completion',()=>{const t={id:'t1',date:'2026-01-01',text:'Review',repeat:'days',days:[1,3],done:{'2026-01-05':true},al:{'2026-01-07':'synthetic-alarm'}};let id=10;const r=cal.plan(t,{days:[5],side:'future',today:'2026-01-06',text:'Review'},()=>('t'+id++));a.equal(r.rows.length,2);a.equal(r.rows[0].done['2026-01-05'],true);a.equal(r.rows[1].id,'t1');a.equal(r.dropped.length,1);a.equal(t.done['2026-01-05'],true)});
+test('local color schedule is bounded and valid',()=>{const c=theme.defaults();c.mode='auto';a.equal(theme.validSchedule(c.schedule),true);for(let h=0;h<24;h++){const x=theme.state(c,new Date(2026,0,1,h,30));a.equal(x.colors.length,5);a(x.colors.every(s=>/^#[0-9A-F]{6}$/i.test(s)));a(x.nextMs>0);a(x.blend>=0&&x.blend<=1)}});
+test('contrast and mixing',()=>{a(theme.contrast('#000000','#FFFFFF')>=20);a.equal(theme.mix('#000000','#FFFFFF',0).toUpperCase(),'#000000');a.equal(theme.mix('#000000','#FFFFFF',1).toUpperCase(),'#FFFFFF')});
